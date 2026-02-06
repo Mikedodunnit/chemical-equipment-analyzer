@@ -1,0 +1,16 @@
+equipment_id,equipment_type,manufacturer,model,year,purchase_price,status,location
+EQ001,Excavator,Caterpillar,CAT 320,2019,185000,Active,Site A
+EQ002,Bulldozer,Komatsu,D65,2018,245000,Active,Site A
+EQ003,Crane,Liebherr,LTM 1100,2020,890000,Active,Site B
+EQ004,Excavator,Volvo,EC480D,2021,320000,Maintenance,Site B
+EQ005,Dump Truck,Caterpillar,777G,2017,650000,Active,Site C
+EQ006,Loader,John Deere,844K,2019,285000,Active,Site A
+EQ007,Excavator,Komatsu,PC360,2020,295000,Active,Site C
+EQ008,Crane,Tadano,ATF 220G-5,2018,720000,Inactive,Site B
+EQ009,Bulldozer,Caterpillar,D6T,2022,385000,Active,Site A
+EQ010,Dump Truck,Volvo,A40G,2019,420000,Active,Site C
+EQ011,Loader,Caterpillar,966M,2020,310000,Maintenance,Site B
+EQ012,Excavator,Hitachi,ZX350,2018,275000,Active,Site A
+EQ013,Crane,Manitowoc,MLC650,2021,1200000,Active,Site B
+EQ014,Bulldozer,John Deere,850K,2019,298000,Active,Site C
+EQ015,Dump Truck,Komatsu,HD785-8,2017,580000,Inactive,Site A
